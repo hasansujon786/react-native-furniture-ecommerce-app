@@ -12,3 +12,4 @@ assets/screens/*
 
 # macOS
 .DS_Store
+config.bat
